@@ -1,6 +1,6 @@
 ##  Project Overview
 
-**Currency Converter Pro** is a professional, feature-rich currency exchange application that provides real-time conversion rates for 160+ world currencies. Built with Python and Tkinter, it offers both **GUI** and **CLI** versions with comprehensive features including conversion history, favorites management, interactive charts, and data export capabilities.
+**Currency Converter Pro** is a professional, feature-rich currency exchange application that provides real-time conversion rates for 160+ world currencies. Built with Python and Tkinter, it offers b**GUI** version with comprehensive features including conversion history, favorites management, interactive charts, and data export capabilities.
 
 ###  Purpose
 - Convert currencies instantly using live exchange rates
